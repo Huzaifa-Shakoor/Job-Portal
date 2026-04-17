@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MS Word Style Input Field</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f0f0f0;
+            margin: 0;
+        }
+        .ms-word-tool {
+            display: flex;
+            align-items: center;
+            background-color: white;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            padding: 10px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        .ms-word-tool input[type="text"] {
+            border: none;
+            outline: none;
+            padding: 5px;
+            font-size: 16px;
+            flex: 1;
+        }
+        .ms-word-tool button {
+            background-color: #0078d4;
+            color: white;
+            border: none;
+            outline: none;
+            padding: 5px 10px;
+            margin-left: 10px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .ms-word-tool button:hover {
+            background-color: #005fa3;
+        }
+    </style>
+</head>
+<body>
+    <div class="ms-word-tool">
+        <input type="text" placeholder="Type here..." />
+        <button type="submit">Send</button>
+    </div>
+</body>
+</html>

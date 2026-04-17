@@ -1,0 +1,9 @@
+{
+    "require": {
+        "dompdf/dompdf": "^3.0",
+        "fpdf/fpdf": "^1.86",
+        "tecnickcom/tcpdf": "*",
+        "symfony/mailer": "*",
+        "google/apiclient": "2.0"
+    }
+}
